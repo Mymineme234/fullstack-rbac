@@ -1,10 +1,8 @@
-const mongoose = require("mongoose");
-
+const mongoose = require('mongoose');
 const permissionSchema = new mongoose.Schema({
-    code: { type: String, required: true, unique: true }, // "users:read"
-    resource: { type: String, required: true }, // "users"
-    action: { type: String, required: true }, // "read"
-    description: { type: String, default: "" },
+  code: { type: String, required: true, unique: true },
+  resource: { type: String, required: true },
+  action: { type: String, required: true },
+  description: { type: String, default: '' },
 });
-
-module.exports = mongoose.model("Permission", permissionSchema);
+module.exports = mongoose.model('Permission', permissionSchema);
